@@ -1,0 +1,21 @@
+/* Final visual refinements */
+.hero-cinematic-image{background-image:url('assets/event-albums/induction-ofest/001.webp')!important;background-size:cover!important;background-position:center 43%!important}
+.about-event-card{min-height:240px;display:flex!important;flex-direction:column;align-items:flex-start;justify-content:space-between;cursor:pointer;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background .35s;border:1px solid #d9c8e8!important}
+.about-event-card p[hidden]{display:none!important}
+.about-event-card h3{font-size:clamp(1.5rem,2.5vw,2.2rem);margin:auto 0!important}
+.about-event-card:nth-child(6n+1){background:#48246c;color:white}.about-event-card:nth-child(6n+2){background:#f0d58a;color:#29133f}.about-event-card:nth-child(6n+3){background:#ddc9ed;color:#29133f}.about-event-card:nth-child(6n+4){background:#6b4388;color:white}.about-event-card:nth-child(6n+5){background:#e9c1d6;color:#29133f}.about-event-card:nth-child(6n){background:#302049;color:white}
+.about-event-card .about-card-star{color:#c29a32}.event-card-cta{font-size:.85rem;font-weight:700;opacity:.9}
+.about-event-card:hover,.about-info-card:not(.about-event-card):hover{transform:translateY(-9px);box-shadow:0 20px 40px #29133f24}
+.about-info-card:not(.about-event-card){transition:transform .3s,box-shadow .3s}
+.about-event-dialog[open]{animation:modal-in .25s ease-out}@keyframes modal-in{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.intro-section{display:flex!important;flex-direction:column!important;text-align:center!important;align-items:center!important;justify-content:center!important;gap:20px!important}.intro-section>*{max-width:100%!important;width:min(100%,1100px)!important}.intro-section h2,.intro-section p{text-align:center!important;margin-left:auto!important;margin-right:auto!important}.intro-section h2{max-width:1000px!important}.intro-section p{max-width:1000px!important}
+@media(prefers-reduced-motion:reduce){.about-event-card,.about-info-card{transition:none!important}.about-event-dialog[open]{animation:none}}
+
+.team-hero{min-height:500px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;isolation:isolate;background:#28103f!important}.team-hero .team-banner-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.team-hero .team-banner-overlay{position:absolute;inset:0;background:linear-gradient(90deg,#200b38d9,#34154fb0);z-index:-1}.team-hero:after,.team-hero:before{display:none!important}.team-hero h1,.team-hero>p{max-width:950px!important;text-align:center!important;margin-left:auto!important;margin-right:auto!important}.team-hero>*:not(.team-banner-video):not(.team-banner-overlay){z-index:1}
+
+@media(min-width:780px){.about-page-hero,.about-story,.about-block{scroll-margin-top:80px}.about-block:nth-of-type(2n){background:linear-gradient(135deg,#f5edf9,#faf6f1)}.about-block:nth-of-type(2n+1){background:linear-gradient(125deg,#fffaf1,#f1e6f9)}}
+.about-info-card{border-radius:24px!important}.about-info-card:focus-visible{outline:3px solid #a675c3;outline-offset:4px}
+
+.sdf-cal-date.sdf-awareness-day{background:#ede1fa!important;border:1px solid #a782c5!important;color:#4d2870}.sdf-cal-date.sdf-official-event{background:#f4d678!important;border:2px solid #c49427!important;color:#29143f!important}.sdf-awareness-label{display:block;font-size:clamp(.45rem,.7vw,.65rem);line-height:1.15;max-width:100%;overflow-wrap:anywhere;margin-top:4px}.sdf-awareness-info{padding:14px;border-left:4px solid #8752b0;background:#f4eaf9}
+
+.faculty-profile{display:flex;gap:16px;padding:18px;border:1px solid #e2d5eb;border-radius:16px;margin:12px 0}.faculty-profile img{width:90px;height:90px;object-fit:cover;border-radius:12px}

@@ -1,0 +1,1 @@
+Updated flag video uses the bundled SDF crest and SDF IS lettering only. No homepage headline is burned into the animation. The navigation Join SDF IS button scrolls to the contact section at the bottom of the homepage. No SQL change is required.

@@ -1,0 +1,4 @@
+.member-instagram{display:inline-flex;margin-top:9px;color:#6b319b;font-weight:700;font-size:.85rem;text-decoration:none}.member-instagram:hover{text-decoration:underline}.member-card img{flex-shrink:0;object-fit:cover}
+
+.member-card[hidden]{display:none!important}
+#admin-member-search{display:block;max-width:440px;width:100%;padding:12px;border:1px solid #d9cde8;border-radius:12px;margin:12px 0}

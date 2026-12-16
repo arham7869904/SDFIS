@@ -1,0 +1,14 @@
+
+.gallery-grid .gallery-tile{background-size:cover;background-repeat:no-repeat;background-position:center 42%}
+.gallery-grid .tile-one{background-image:url('assets/event-albums/cultura/015.webp')}
+.gallery-grid .tile-two{background-image:url('assets/event-albums/ignis/002.webp')}
+.gallery-grid .tile-three{background-image:url('assets/event-albums/induction-ofest/015.webp')}
+.gallery-grid .tile-four{background-image:url('assets/event-albums/debate/001.webp');background-position:center 51%}
+.gallery-grid .gallery-tile::after{background:linear-gradient(0deg,rgba(27,9,41,.9),transparent 50%)}
+.hero-actions .feature-trigger{font:inherit;font-weight:600;background:none;color:white;border:0;cursor:pointer;padding:.5rem 0}
+.featured-memory{background:#20102e;color:#fff;width:min(900px,94vw);border:0;border-radius:14px;padding:16px;max-height:95vh;overflow:auto}
+.featured-memory::backdrop{background:#140b20dc}.featured-memory>div{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}.featured-memory h2{font:clamp(22px,3vw,35px) Georgia,serif;margin:0}.featured-memory button{background:transparent;color:white;border:1px solid #ffffff80;border-radius:50%;width:36px;height:36px;cursor:pointer}.featured-memory img{width:100%;height:auto;max-height:66vh;object-fit:contain;display:block;background:#150e19}.featured-memory a{color:#efd197;display:inline-block;margin:14px 0 0}
+
+.show-event-covers .gallery-dialog-head{align-items:center;padding:clamp(16px,3vw,32px);min-height:145px;border-radius:10px;margin-bottom:14px;color:white;background:linear-gradient(90deg,#241032ee 0%,#24103299 46%,#24103225),url('assets/event-albums/cultura/077.webp') center 42%/cover}
+.show-event-covers .gallery-dialog-head h2{color:white;margin:.2em 0}.show-event-covers .gallery-dialog-head .eyebrow{color:#ffe4a4}
+.gallery-tile .rotating-cover{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center 42%;opacity:0;transition:opacity .8s ease;pointer-events:none}.gallery-tile .rotating-cover.visible{opacity:1}.gallery-tile::after{z-index:1;pointer-events:none}.gallery-tile span:not(.rotating-cover){z-index:2}.rotation-toggle{display:block;margin:12px 0 0 auto;border:1px solid #c9b9cd;border-radius:20px;padding:6px 14px;color:#482758;background:transparent;cursor:pointer}@media(prefers-reduced-motion:reduce){.gallery-tile .rotating-cover{transition:none}}

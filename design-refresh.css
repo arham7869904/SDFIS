@@ -1,0 +1,17 @@
+/* SDF IS homepage refinements — preserves admin and live-content integration */
+.intro-section .section-heading{max-width:1000px}.intro-section .section-heading h2{max-width:950px;line-height:1.12}.intro-description{max-width:700px;margin:22px 0 0;color:#493b63;font-size:clamp(1.1rem,1.65vw,1.4rem);line-height:1.7;font-weight:500}
+.news-section{background:linear-gradient(135deg,#faf3ff 0%,#f5edff 50%,#fff5de 100%)}
+.news-card.small-news{background:#fffdfc;box-shadow:0 12px 30px rgba(51,23,87,.055)}
+.gallery-section{background:linear-gradient(145deg,#fffaf1,#f5edff)}
+.societies-section{background:linear-gradient(130deg,#25113e,#391958 65%,#472068)}
+.help-section{background:radial-gradient(circle at 15% 20%,#fff6d4 0%,transparent 45%),linear-gradient(130deg,#fff2bf,#f2d9ff 80%)}
+.help-section .help-copy h2{color:#35154f}.help-section .help-copy h2 em{color:#8248b4}.help-section .help-copy>p:not(.eyebrow){color:#432f59}.help-section .ai-note{background:rgba(255,255,255,.55);border-left:3px solid #7e45b1;padding:14px 18px;border-radius:5px}
+.team-grid-featured{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);align-items:stretch;gap:18px}.team-grid-featured .card-violet{min-height:330px;display:flex;flex-direction:column;justify-content:flex-end}.team-grid-featured .team-card-president{align-self:end;min-height:255px}
+@media(max-width:680px){.team-grid-featured{grid-template-columns:1fr}.team-grid-featured .card-violet{min-height:280px}.team-grid-featured .team-card-president{min-height:200px}.intro-description{font-size:1.05rem}}
+
+/* Preserve the approved SDF IS featured-team layout even when records load. */
+#team .team-grid-featured{display:grid;grid-template-columns:minmax(0,2fr) minmax(240px,1fr);gap:18px;align-items:stretch}
+#team .team-grid-featured>.card-violet{background:#3b1c65;color:#fff;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end}
+#team .team-grid-featured>.card-violet h3,#team .team-grid-featured>.card-violet p{color:#fff}
+#team .team-grid-featured>.team-card-president{align-self:end;min-height:255px}
+@media(max-width:680px){#team .team-grid-featured{grid-template-columns:1fr}#team .team-grid-featured>.card-violet{min-height:280px}#team .team-grid-featured>.team-card-president{min-height:200px}}

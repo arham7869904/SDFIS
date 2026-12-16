@@ -1,0 +1,15 @@
+SDF IS: WHY THE DASHBOARD SHOWED ZERO
+
+The previous SQL you ran was the database setup SQL, not the content INSERT migration.
+This package contains RUN-THIS-IMPORT.sql with the actual existing members and website text.
+
+1. Back up Supabase tables first.
+2. Supabase Dashboard > SQL Editor > NEW QUERY. Verify selector says Database, NOT Logs.
+3. Open RUN-THIS-IMPORT.sql in Notepad, Ctrl+A, Ctrl+C; paste into new query.
+4. Run once. Read the counts at bottom; expect 67 team members and ~225 website text records if database was empty.
+5. Reload admin dashboard with Ctrl+F5; check Team Members and Website Text & Settings.
+6. Existing public website design is unchanged.
+7. If a query fails, copy the full error and do not run other SQL.
+
+IMPORTANT: This import is non-destructive and skips exact matching existing member names/groups and existing text keys. For already edited original HTML text, review imported text before publishing.
+The dashboard only edits structured records and marked text, not arbitrary layout/CSS/images.

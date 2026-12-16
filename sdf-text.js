@@ -1,0 +1,1 @@
+(async()=>{const db=window.sdfClient;if(!db)return;const {data,error}=await db.from('site_content').select('key,value').like('key','text:%');if(error)return;const map=new Map((data||[]).map(x=>[x.key,x.value]));document.querySelectorAll('[data-sdf-edit]').forEach(el=>{const v=map.get(el.dataset.sdfEdit);if(v!==undefined&&v!==null)el.textContent=v})})();

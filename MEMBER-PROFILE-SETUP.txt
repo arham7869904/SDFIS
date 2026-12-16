@@ -1,0 +1,5 @@
+1. Run MEMBER-INSTAGRAM-MIGRATION.sql in Supabase SQL Editor with Database selected.
+2. Deploy this website folder to the same Cloudflare Pages project.
+3. Admin > Team Members: open a member or Add new, enter Instagram URL and choose an image file. Wait for upload success, then click Save.
+4. Ensure Published is checked. Reload the public Team Members page.
+5. Existing records remain unchanged. site-media bucket upload policies must allow authorized admins.

@@ -1,0 +1,13 @@
+SDF IS — Content Management + Calendar Upgrade
+
+1. Keep your previous ZIP as a backup. Do not delete your Supabase project.
+2. In Supabase Dashboard > SQL Editor > New query, paste and RUN MIGRATE-EXISTING-CONTENT.sql ONCE. This imports 67 original team members and current text without overwriting existing records. It does not delete existing Supabase content.
+3. Extract this ZIP to a NEW folder. Open Command Prompt in the SDF-IS-Website folder (the folder containing index.html).
+4. Run: py -m http.server 8000
+5. Open http://localhost:8000/index.html and use Admin Login in the footer. If you see old files, stop the previous server with Ctrl+C and restart from the new folder.
+6. Admin > Website Text & Settings: click preloaded text records and edit Value; keep Key unchanged.
+7. Admin > Team Members: all 67 original team members should be listed after migration; new Supabase members are preserved.
+8. Admin > Events & Calendar: Add new, choose title/date/time, set Published, Save changes. On homepage click Open calendar.
+9. Refresh the public website to see edits.
+
+NOTES: This is a non-destructive migration; existing hardcoded design and images remain as fallbacks. Editing CSS, page layouts, complex rich-text formatting, and image assets embedded in CSS are NOT yet supported from the dashboard. The calendar and content editor are new. Use a local HTTP server, not file://. A real Supabase login has not been verified from this environment.

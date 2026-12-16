@@ -1,0 +1,12 @@
+/* Accessible event card contrast; overrides inherited heading styles. */
+.about-event-card:nth-child(6n+1){--event-bg:#48246c;--event-fg:#fff;--event-hover:#603589}
+.about-event-card:nth-child(6n+2){--event-bg:#f0d58a;--event-fg:#29133f;--event-hover:#e8c86f}
+.about-event-card:nth-child(6n+3){--event-bg:#ddc9ed;--event-fg:#29133f;--event-hover:#d1b4e8}
+.about-event-card:nth-child(6n+4){--event-bg:#6b4388;--event-fg:#fff;--event-hover:#805aa0}
+.about-event-card:nth-child(6n+5){--event-bg:#e9c1d6;--event-fg:#29133f;--event-hover:#dfafcb}
+.about-event-card:nth-child(6n){--event-bg:#302049;--event-fg:#fff;--event-hover:#50336b}
+.about-event-card{background:var(--event-bg)!important;color:var(--event-fg)!important}
+.about-event-card h3,.about-event-card .event-card-cta{color:var(--event-fg)!important;-webkit-text-fill-color:var(--event-fg)!important;opacity:1!important;text-shadow:none!important}
+.about-event-card:hover,.about-event-card:focus-visible{background:var(--event-hover)!important;transform:translateY(-7px);box-shadow:0 18px 40px #29133f35}
+.about-event-card:focus-visible{outline:3px solid #b48b22;outline-offset:3px}
+.about-event-dialog #about-event-close{background:#fff;border:1px solid #bba9ce;color:#29133f;border-radius:8px;padding:9px;cursor:pointer}

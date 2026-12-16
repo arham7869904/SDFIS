@@ -1,0 +1,9 @@
+1. Back up Supabase data (export public.team_members from Table Editor).
+2. Supabase > SQL Editor > New Query > Database. Run SUPABASE-COMPLETE-MEMBER-FIX.sql.
+3. Do not re-run the content import or re-add your admin UID.
+4. Deploy SDF-IS-Website folder to your EXISTING Cloudflare Pages project.
+5. Hard refresh live site (Ctrl+Shift+R).
+6. Admin > Team Members: search by name, role or group, select existing entry to edit or Add new.
+7. Enter name, role, group, Instagram URL, and upload photo. Wait for upload success; check Published; Save.
+8. Open team-members.html and test public search. It now filters Leadership, Core and Active cards.
+If uploads fail, send the exact error shown. The database migration doesn't guarantee network/upload success.
